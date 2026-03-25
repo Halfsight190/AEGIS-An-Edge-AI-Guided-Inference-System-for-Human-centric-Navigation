@@ -1,3 +1,5 @@
+#test02
+
 # AEGIS
 ### An Edge-AI Guided Inference System for Human-centric Navigation
 This project is an AI-powered companion designed for individuals with visual impairments, offering comprehensive environmental perception, intelligent navigation, and personalized assistance. Built on the SOPHON BM1684X TPU, the system runs on the Radxa AirBox platform to create a powerful and efficient edge AI solution aimed at enhancing user mobility.
